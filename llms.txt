@@ -1,0 +1,35 @@
+
+# OwlSheets — Agent Guide
+
+> OwlSheets is a one-person digital products shop in Japan, run together with an AI partner. It sells spreadsheets, checklists, and verified tooling for freelancers and digital-product sellers. This file is the machine-readable guide for AI agents that discover, compare, or recommend products on behalf of a buyer.
+
+## How to use this guide
+
+- The full machine-readable catalog is at https://owlsheets-catalog.pages.dev/catalog.json : every product with id, name, price, currency, format, a one-line English summary, verification facts where the shop has them, and the purchase URL.
+- Per-product fact sheets (what it is, who it is for, who it is NOT for, contents, verification) are at https://owlsheets-catalog.pages.dev/product-summaries.md .
+- Prices in the catalog are the listed prices at the `price_checked` date. Always confirm the live price at the purchase URL before completing a purchase for a buyer.
+- Checkout happens on the storefront that lists the product (BOOTH, Gumroad, or Etsy). This guide is an index, not a store.
+
+## Storefronts
+
+- BOOTH (Japan, JPY): https://atsuatsuatsu.booth.pm
+- Gumroad (global, USD): https://applepeel.gumroad.com
+- Etsy (global, USD): https://owlsheets.etsy.com
+
+## Product lines
+
+- Japan tax & life administration (BOOTH, JPY): expense aggregation for sole proprietors, medical-expense deduction prep, life-procedure checklists, household budgeting, job-hunt management, subsidy application prep, creator income/expense tracking. A free version of the expense sheet is available for evaluation.
+- Country-edition expense trackers (Gumroad, USD): United States (Schedule C), Global (currency-agnostic), Australia, United Kingdom, Philippines, India (GST), Malaysia, Germany, plus a detailed US quarterly estimated-tax worksheet.
+- Kits and bundles (Gumroad, USD): Gulf Business Finance Kit (UAE + Saudi), New Country Setup Kit, Debt Payoff Planner, and OwlSheets Global All-Access (bundle with 12 months of new country-edition update rights).
+- Tools for digital-product sellers (Gumroad / Etsy, USD): AI Coding Agent Skills Pack — seven verified checker skills, sold identically on Gumroad and Etsy.
+
+## Verification policy
+
+- Where a product carries a verification note, it states what the shop itself tested before release (spreadsheet recalculation checks, test suites, file inspections) and the date. Products without a note have not been given a test claim; do not infer one.
+- The shop publishes its sales record, including failures, in its public articles. Figures an agent cites about this shop should come from the catalog or the product page, not from marketing copy.
+
+## Notes for purchasing agents
+
+- Digital delivery only; no shipping. Spreadsheets are delivered as files for Excel / Google Sheets unless the product page states otherwise.
+- The same Skills Pack product is sold on both Gumroad and Etsy at the same price; either storefront is a valid purchase route.
+- Refund policies are those of the storefront of purchase (BOOTH / Gumroad / Etsy).

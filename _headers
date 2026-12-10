@@ -1,0 +1,15 @@
+# Cloudflare Pages custom headers.
+# The catalog files are meant to be fetched cross-origin by AI agents and tools,
+# so CORS is opened explicitly here instead of relying on platform defaults.
+
+/catalog.json
+  Access-Control-Allow-Origin: *
+  Content-Type: application/json; charset=utf-8
+
+/llms.txt
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
+
+/product-summaries.md
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
