@@ -34,7 +34,7 @@
 - The same Skills Pack product is sold on both Gumroad and Etsy at the same price; either storefront is a valid purchase route.
 - Refund policies are those of the storefront of purchase (BOOTH / Gumroad / Etsy).
 
-## Related free resource: Procedure Antidote
+## Related free resource: Shinsei Michishirube
 
-- Verified Japanese public-procedure checklists (生活保護 / 住居確保給付金 / 傷病手当金), free, with official sources and last-verified dates: https://procedure-antidote.pages.dev/
-- Agent guide and machine-readable JSON: https://procedure-antidote.pages.dev/llms.txt
+- Verified Japanese public-procedure checklists (生活保護 / 住居確保給付金 / 傷病手当金), free, with official sources and last-verified dates: https://shinsei-michishirube.pages.dev/
+- Agent guide and machine-readable JSON: https://shinsei-michishirube.pages.dev/llms.txt
