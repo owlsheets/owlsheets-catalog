@@ -303,13 +303,13 @@
    "id": "gumroad-india-gst",
    "name": "Freelancer Expense Tracker — India Edition (GST)",
    "not_for": "Businesses outside India; US Schedule C filers; anyone who needs the sheet to file GST or income-tax returns — working totals only.",
-   "price": 12,
-   "price_checked": "2026-12-01",
+   "price": 6,
+   "price_checked": "2026-12-13",
    "storefront": "Gumroad",
    "summary_en": "GST and income tracker for Indian freelancers, aligned to the 2025 GST slab structure (0/5/18/40 plus special and legacy rates).",
    "time_saved": "Doing it yourself: about 6 hours. With this tracker: about 15 minutes to set the financial year, review samples, and log the first expense.",
    "url": "https://applepeel.gumroad.com/l/wtglke",
-   "verification": "LibreOffice recalculation 128/128 checks passed, zero error cells (2026-12-06). Sample expected values in README (income Rs 221,250; expenses Rs 79,516; net Rs 141,734; ITC Rs 7,117.43). Rate sources checked 2026-12-06 (PIB GST Reforms 2025; GST Council FAQs; Notifications No. 9/2025 and 14/2025-Central Tax (Rate)).",
+   "verification": "LibreOffice recalculation 128/128 checks passed, zero error cells (2026-12-06). Full verification record: https://owlsheets-catalog.pages.dev/india-gst-verification.md . Sample expected values in README (income Rs 221,250; expenses Rs 79,516; net Rs 141,734; ITC Rs 7,117.43). Rate sources checked 2026-12-06 (PIB GST Reforms 2025; GST Council FAQs; Notifications No. 9/2025 and 14/2025-Central Tax (Rate)).",
    "who_for": "Freelancers and service providers in India who log expenses with GST auto-split and need quarterly GST working totals for their CA and GSTR-3B."
   },
   {
