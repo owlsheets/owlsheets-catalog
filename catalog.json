@@ -37,6 +37,7 @@
    "summary_en": "Sheet for managing job applications, interviews, and offers during a job hunt in Japan.",
    "time_saved": "Doing it yourself: about 4 hours. With this sheet: about 15 minutes to review the sample data and register the first company.",
    "url": "https://atsuatsuatsu.booth.pm/items/9247040",
+   "verification": "LibreOffice recalculation, zero error cells; 15/15 independent checks passed against sample data (10 applications, document-pass rate 0.667, average offered salary JPY 6.06M) on 2026-12-12. Distributed zip verified identical to the checked file.",
    "who_for": "Job seekers in Japan managing multiple applications and interviews."
   },
   {
@@ -53,6 +54,7 @@
    "summary_en": "2027 household budget sheet with monthly tracking.",
    "time_saved": "Doing it yourself: about 3 hours. With this sheet: about 10 minutes to review the sample data and enter the first month.",
    "url": "https://atsuatsuatsu.booth.pm/items/9247115",
+   "verification": "LibreOffice recalculation, zero error cells; 46/46 independent checks passed against sample data (annual income JPY 920,000; expenses JPY 706,440; balance JPY 213,560; savings rate 23.2%) on 2026-12-12. Distributed zip verified identical to the checked file.",
    "who_for": "Households tracking 2027 income and spending in a spreadsheet."
   },
   {
@@ -69,6 +71,7 @@
    "summary_en": "Checklist of 78 life-administration procedures in Japan (moving, registrations, renewals).",
    "time_saved": "Doing it yourself: about 6 hours. With this sheet: about 20 minutes to choose a life event and check the first procedure.",
    "url": "https://atsuatsuatsu.booth.pm/items/9247391",
+   "verification": "LibreOffice recalculation, zero error cells; 25/25 independent checks passed (78 checklist items across 5 life events; per-event progress rates) on 2026-12-12. Distributed zip verified identical to the checked file.",
    "who_for": "People in Japan facing a move, marriage registration, job start/change, resignation, or childbirth/childcare procedures who want the steps in one trackable list."
   },
   {
@@ -85,6 +88,7 @@
    "summary_en": "Free version of the expense aggregation sheet for Japanese sole proprietors.",
    "time_saved": "Doing it yourself: about 2 hours. With this free version: about 5 minutes to review the sample data and enter the first expense.",
    "url": "https://atsuatsuatsu.booth.pm/items/9247487",
+   "verification": "LibreOffice recalculation, zero error cells; 14/14 independent checks passed against sample data (8 entries, 2026 total JPY 141,380, monthly aggregation) on 2026-12-12. Distributed zip verified identical to the checked file.",
    "who_for": "Japanese sole proprietors / side-business earners who want to try the paid expense sheet's workflow before buying."
   },
   {
@@ -152,6 +156,7 @@
    "summary_en": "2027 goal and habit tracker sheet.",
    "time_saved": "Doing it yourself: about 3 hours. With this sheet: about 10 minutes to review the samples and enter the first annual goal.",
    "url": "https://atsuatsuatsu.booth.pm/items/9266318",
+   "verification": "LibreOffice recalculation, zero error cells; 31/31 independent checks passed against sample data (12 annual goals, average progress 27.4%; weekly habit rate 37/56) on 2026-12-12. Distributed zip verified identical to the checked file.",
    "who_for": "Individuals managing personal goals and habits for 2027 in a spreadsheet."
   },
   {
@@ -202,6 +207,7 @@
    "summary_en": "Japanese stamp set of Minerva, the OwlSheets owl mascot (v3, minimal logo style).",
    "time_saved": "Doing it yourself: about 3 hours. With this pack: about 5 minutes to download and place the first stamp.",
    "url": "https://atsuatsuatsu.booth.pm/items/9266348",
+   "verification": "File inspection on 2026-12-12: distributed zip contains 12 transparent PNG images, each 740x640 px with alpha channel, plus README — matching the listing.",
    "who_for": "Freelancers and side-business earners who want money-and-work themed digital stamps for chats, notes, and social posts. Personal use by the buyer."
   },
   {
@@ -420,6 +426,7 @@
    "summary_en": "Kit for setting up expense tracking in a new country.",
    "time_saved": "Doing it yourself: about 8 hours. With this kit: about 20 minutes to open the English or Arabic edition, enter the move date, and start the pre-move checklist.",
    "url": "https://applepeel.gumroad.com/l/kfyxer",
+   "verification": "LibreOffice recalculation of both EN and AR editions, zero error cells; 126/126 independent checks passed (checklist progress, document days-left, budget differences, monthly freelance income/expense aggregation with per-row exchange rates) on 2026-12-12. Distributed zip verified identical to the checked files.",
    "who_for": "People relocating to a new country who want the move organized step by step — before leaving, during the first 90 days, and while settling in."
   },
   {

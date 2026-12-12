@@ -35,7 +35,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** Excel (.xlsx); open in Excel or import into Google Sheets (per product README). Language: Japanese.
 - **Price:** JPY 980 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 4 hours to redesign scattered notes on applications, interviews, company research, and self-analysis into one management table. With this sheet: about 15 minutes to review the sample data and register your first company. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** LibreOffice recalculation, zero error cells; 15/15 independent checks passed against sample data (10 applications, document-pass rate 0.667, average offered salary JPY 6.06M) on 2026-12-12. Distributed zip verified identical to the checked file.
 - **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247040
 
 ## booth-kakeibo-2027 — 2027年版 家計簿シート B
@@ -47,7 +47,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** Excel (.xlsx); open in Excel or import into Google Sheets (per product README). Language: Japanese.
 - **Price:** JPY 680 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 3 hours to build a year of monthly budget sheets, an expense memo, subscription annual conversions, and hometown-tax/medical memos from a blank sheet. With this sheet: about 10 minutes to review the sample data and enter the first month's income and expenses. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** LibreOffice recalculation, zero error cells; 46/46 independent checks passed against sample data (annual income JPY 920,000; expenses JPY 706,440; balance JPY 213,560; savings rate 23.2%) on 2026-12-12. Distributed zip verified identical to the checked file.
 - **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247115
 
 ## booth-kurashi-checklist — 暮らしの手続きチェックリスト
@@ -59,7 +59,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** Excel (.xlsx); open in Excel or import into Google Sheets (per product README). Language: Japanese.
 - **Price:** JPY 880 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research the offices, required documents, and deadline guidelines for moving, marriage, job change, resignation, and childbirth procedures and build a 78-item progress table. With this sheet: about 20 minutes to choose your life event and check the first procedure. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** LibreOffice recalculation, zero error cells; 25/25 independent checks passed (78 checklist items across 5 life events; per-event progress rates) on 2026-12-12. Distributed zip verified identical to the checked file.
 - **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247391
 
 ## booth-keihi-free — 経費集計シート無料版
@@ -71,7 +71,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** Excel (.xlsx), works in Microsoft Excel (Windows / Mac) and Google Sheets (per product README). Language: Japanese.
 - **Price:** JPY 0 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 2 hours to research the basic shape of an expense aggregation table and build entry rows with category/monthly totals. With this free version: about 5 minutes to review the sample data and enter your first expense. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** LibreOffice recalculation, zero error cells; 14/14 independent checks passed against sample data (8 entries, 2026 total JPY 141,380, monthly aggregation) on 2026-12-12. Distributed zip verified identical to the checked file.
 - **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247487
 
 ## booth-houjin-pack-sole — 法人パック個人事業主版
@@ -119,7 +119,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** Excel (.xlsx); open in Excel or import into Google Sheets (per product README). Language: Japanese.
 - **Price:** JPY 680 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 3 hours to build linked annual-goal, monthly-milestone, weekly-habit, and monthly-review tables with auto-aggregation from a blank sheet. With this sheet: about 10 minutes to review the samples and enter your first annual goal. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** LibreOffice recalculation, zero error cells; 31/31 independent checks passed against sample data (12 annual goals, average progress 27.4%; weekly habit rate 37/56) on 2026-12-12. Distributed zip verified identical to the checked file.
 - **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266318
 
 ## booth-iryouhi-sheet — 医療費控除・確定申告準備シート v1.1
@@ -155,7 +155,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** PNG image files (transparent background). No spreadsheet software required.
 - **Price:** JPY 300 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 3 hours to devise phrases for work/money scenes, draw 12 illustrations, and prepare transparent PNGs. With this pack: about 5 minutes to download and place your first stamp. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** File inspection on 2026-12-12: distributed zip contains 12 transparent PNG images, each 740x640 px with alpha channel, plus README — matching the listing.
 - **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266348
 
 ---
@@ -313,7 +313,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Format & requirements:** Excel (.xlsx); Microsoft Excel and Google Sheets (upload and open with Google Sheets), per product README.
 - **Price:** USD 24 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 8 hours to assemble a move-abroad checklist, document register, first-90-days plan, local-currency budget, and multi-currency freelance tracker from scattered notes and blank sheets. With this kit: about 20 minutes to open the English or Arabic edition, enter your move date, and start the pre-move checklist. (Shop's published estimate.)
-- **Verification:** not documented in source files.
+- **Verification:** LibreOffice recalculation of both EN and AR editions, zero error cells; 126/126 independent checks passed (checklist progress, document days-left, budget differences, monthly freelance income/expense aggregation with per-row exchange rates) on 2026-12-12. Distributed zip verified identical to the checked files.
 - **Purchase URL:** https://applepeel.gumroad.com/l/kfyxer
 
 ## gumroad-debt-payoff-planner — Debt Payoff Planner
@@ -358,7 +358,6 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 
 Fields that could not be confirmed from product source files, by product:
 
-- **No verification record documented:** booth-tenshoku-sheet, booth-kakeibo-2027, booth-kurashi-checklist, booth-keihi-free, booth-goal-tracker-2027, booth-minerva-stamps-jp, gumroad-new-country-setup-kit.
 - **Verification stated without a check-count:** gumroad-global-edition, gumroad-australia-edition, gumroad-uk-edition, gumroad-philippines-edition (listings say totals are formula-driven and verified), booth-iryouhi-sheet (sample values published as verified; no count).
 - **"Who it is NOT for" not documented:** gumroad-all-access.
 - All other fields for all 28 products were confirmed in the products' own README, listing, or changelog files.
