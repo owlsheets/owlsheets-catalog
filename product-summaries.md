@@ -24,7 +24,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 1,480 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to research account categories and the blue-return statement order and build category/monthly aggregation tables and charts from a blank sheet. With this sheet: about 10 minutes to review the sample data and enter your first expense. (Shop's published estimate.)
 - **Verification:** v1.1 formulas verified by LibreOffice recalculation — all checks passed, zero recalculation errors; aggregation values regression-matched against v1.0; net-proceeds calculation hand-checked on 3 cases; ¥200,000-threshold judgment tested on 2 scenarios; checklist progress confirmed (product CHANGELOG, 2026-12-08). Note: the CHANGELOG records the v1.1 release as adding the net-proceeds and filing-check sheets; fee preset initial values were checked against published sources on 2026-12-08 and are buyer-editable.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9246622
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9246622?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-tenshoku-sheet — 転職活動管理シート
 
@@ -36,7 +36,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 980 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 4 hours to redesign scattered notes on applications, interviews, company research, and self-analysis into one management table. With this sheet: about 15 minutes to review the sample data and register your first company. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation, zero error cells; 15/15 independent checks passed against sample data (10 applications, document-pass rate 0.667, average offered salary JPY 6.06M) on 2026-12-12. Distributed zip verified identical to the checked file.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247040
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247040?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-kakeibo-2027 — 2027年版 家計簿シート B
 
@@ -48,7 +48,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 680 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 3 hours to build a year of monthly budget sheets, an expense memo, subscription annual conversions, and hometown-tax/medical memos from a blank sheet. With this sheet: about 10 minutes to review the sample data and enter the first month's income and expenses. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation, zero error cells; 46/46 independent checks passed against sample data (annual income JPY 920,000; expenses JPY 706,440; balance JPY 213,560; savings rate 23.2%) on 2026-12-12. Distributed zip verified identical to the checked file.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247115
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247115?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-kurashi-checklist — 暮らしの手続きチェックリスト
 
@@ -60,7 +60,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 880 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research the offices, required documents, and deadline guidelines for moving, marriage, job change, resignation, and childbirth procedures and build a 78-item progress table. With this sheet: about 20 minutes to choose your life event and check the first procedure. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation, zero error cells; 25/25 independent checks passed (78 checklist items across 5 life events; per-event progress rates) on 2026-12-12. Distributed zip verified identical to the checked file.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247391
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247391?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-keihi-free — 経費集計シート無料版
 
@@ -72,7 +72,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 0 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 2 hours to research the basic shape of an expense aggregation table and build entry rows with category/monthly totals. With this free version: about 5 minutes to review the sample data and enter your first expense. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation, zero error cells; 14/14 independent checks passed against sample data (8 entries, 2026 total JPY 141,380, monthly aggregation) on 2026-12-12. Distributed zip verified identical to the checked file.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247487
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9247487?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-houjin-pack-sole — 法人パック個人事業主版
 
@@ -84,7 +84,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 2,480 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research the invoice-system description requirements and the Electronic Books Preservation Act storage requirements and build the four documents and the storage register from blank sheets. With this pack: about 20 minutes to set your business information and registration number and create your first invoice. (Shop's published estimate.)
 - **Verification:** Formulas verified by LibreOffice Calc recalculation — 47/47 checks passed (per product listing fact sheet).
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9265240
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9265240?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-houjin-pack-corp — 法人パック法人・社内利用版
 
@@ -96,7 +96,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 8,800 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 8 hours to research the invoice-system and Electronic Books Preservation Act requirements and prepare the four documents, the storage register, and an in-house rollout / format-unification procedure. With this pack: about 30 minutes to set your company information and place the master copy following the rollout guide. (Shop's published estimate.)
 - **Verification:** Formulas verified by LibreOffice Calc recalculation — 47/47 checks passed (per product listing fact sheet).
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9265243
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9265243?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-hojokin-kit — 持続化補助金申請準備キット
 
@@ -108,7 +108,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 980 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 8 hours to research the application guidelines and preparation steps and build a deadline-backward schedule, a plan checklist, and an evidence register from blank sheets. With this kit: about 30 minutes to enter the application deadline and review the first auto-placed milestone. (Shop's published estimate.)
 - **Verification:** Formulas verified — LibreOffice recalculation cross-checked against an independent calculation, 101/101 checks passed (per product README).
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9265249
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9265249?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-goal-tracker-2027 — 2027年目標・習慣トラッカー
 
@@ -120,7 +120,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 680 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 3 hours to build linked annual-goal, monthly-milestone, weekly-habit, and monthly-review tables with auto-aggregation from a blank sheet. With this sheet: about 10 minutes to review the samples and enter your first annual goal. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation, zero error cells; 31/31 independent checks passed against sample data (12 annual goals, average progress 27.4%; weekly habit rate 37/56) on 2026-12-12. Distributed zip verified identical to the checked file.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266318
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266318?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-iryouhi-sheet — 医療費控除・確定申告準備シート v1.1
 
@@ -132,7 +132,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 980 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research the deduction threshold, reimbursement offsets, which-filer comparisons, and the self-medication scheme comparison and build aggregation tables from a blank sheet. With this sheet: about 15 minutes to review the sample data and enter your first medical receipt. (Shop's published estimate.)
 - **Verification:** The product README publishes the included sample data as verified, with full expected values (sample: total payments ¥526,600; reimbursements ¥194,500; net burden ¥332,100; threshold ¥100,000; deduction ¥232,100; refund estimate ¥46,420 at the default 20% assumed rate). A recalculation check-count is not documented in source files.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266335
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266335?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-doujin-sheet — 同人・ハンドメイド作家向け収支シート
 
@@ -144,7 +144,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 980 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to research per-channel fees and the transfer categories for a tax return and build an income/expense table computing net proceeds and income estimates from a blank sheet. With this sheet: about 15 minutes to review the samples and enter your first sales record. (Shop's published estimate.)
 - **Verification:** Formulas verified — LibreOffice recalculation cross-checked against an independent calculation, 193/193 checks passed (per product README).
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266341
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266341?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## booth-minerva-stamps-jp — ミネルヴァ BOOTH限定スタンプ v3 JP
 
@@ -156,7 +156,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** JPY 300 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 3 hours to devise phrases for work/money scenes, draw 12 illustrations, and prepare transparent PNGs. With this pack: about 5 minutes to download and place your first stamp. (Shop's published estimate.)
 - **Verification:** File inspection on 2026-12-12: distributed zip contains 12 transparent PNG images, each 740x640 px with alpha channel, plus README — matching the listing.
-- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266348
+- **Purchase URL:** https://atsuatsuatsu.booth.pm/items/9266348?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ---
 
@@ -170,7 +170,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to research the Schedule C expense lines and build a categorized tracker, mileage log, and dashboard from a blank sheet. With this tracker: about 10 minutes to open the sample data, clear it, and log your first expense. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation 76/76 checks passed, zero error cells (2026-12-08). The estimated-tax factors (92.35%, 15.3%) and quarterly due dates follow IRS Form 1040-ES and Schedule SE, checked against IRS.gov on 2026-12-08 (per product README/listing).
-- **Purchase URL:** https://applepeel.gumroad.com/l/schedule-c-expense-tracker
+- **Purchase URL:** https://applepeel.gumroad.com/l/schedule-c-expense-tracker?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-global-edition — Freelancer Expense & Income Tracker — Global Edition
 
@@ -182,7 +182,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to work out a country-neutral category system and build GST/VAT extraction, income tracking, and dashboard formulas from a blank sheet. With this tracker: about 10 minutes to set your year and currency, review the sample entries, and log your first expense. (Shop's published estimate.)
 - **Verification:** The product listing states that every total is formula-driven and verified; a recalculation check-count is not documented in source files.
-- **Purchase URL:** https://applepeel.gumroad.com/l/hefvxg
+- **Purchase URL:** https://applepeel.gumroad.com/l/hefvxg?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-australia-edition — Expense Tracker — Australia Edition
 
@@ -194,7 +194,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to research Australian GST and BAS quarters and build a July–June tracker with GST extraction and quarterly summaries from a blank sheet. With this tracker: about 15 minutes to set the financial year, review the sample data, and log your first expense. (Shop's published estimate.)
 - **Verification:** The product listing states that every total is formula-driven and verified; a recalculation check-count is not documented in source files.
-- **Purchase URL:** https://applepeel.gumroad.com/l/rsods
+- **Purchase URL:** https://applepeel.gumroad.com/l/rsods?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-uk-edition — Expense Tracker — UK Edition
 
@@ -206,7 +206,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research SA103 categories and VAT treatment and build an April–April tracker with VAT extraction and category totals from a blank sheet. With this tracker: about 15 minutes to set the tax year, review the sample data, and log your first expense. (Shop's published estimate.)
 - **Verification:** The product listing states that every total is formula-driven and verified; a recalculation check-count is not documented in source files.
-- **Purchase URL:** https://applepeel.gumroad.com/l/bejgv
+- **Purchase URL:** https://applepeel.gumroad.com/l/bejgv?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-philippines-edition — Expense Tracker — Philippines Edition
 
@@ -218,7 +218,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 9 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to research BIR quarterly bookkeeping and the 8% income-tax option and build a peso tracker with quarterly totals from a blank sheet. With this tracker: about 15 minutes to set the year, review the sample data, and log your first income or expense entry. (Shop's published estimate.)
 - **Verification:** The product listing states that every total is formula-driven and verified; a recalculation check-count is not documented in source files.
-- **Purchase URL:** https://applepeel.gumroad.com/l/rwichd
+- **Purchase URL:** https://applepeel.gumroad.com/l/rwichd?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-india-gst — Freelancer Expense Tracker — India Edition (GST)
 
@@ -230,7 +230,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 12 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research India's current GST rates and financial-year rules and build GST extraction, ITC working totals, and quarterly summaries from a blank sheet. With this tracker: about 15 minutes to set the financial year, review the sample data, and log your first expense. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation 128/128 checks passed, zero error cells (2026-12-06). Sample-data expected values are published in the README (FY2025-26 sample: income Rs 221,250; expenses Rs 79,516; net Rs 141,734; GST inside expenses / ITC Rs 7,117.43). Rate sources checked 2026-12-06 are listed in the README (PIB "GST Reforms 2025", GST Council FAQs, Notifications No. 9/2025 and 14/2025-Central Tax (Rate)).
-- **Purchase URL:** https://applepeel.gumroad.com/l/wtglke
+- **Purchase URL:** https://applepeel.gumroad.com/l/wtglke?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-malaysia-edition — Expense Tracker — Malaysia Edition
 
@@ -242,7 +242,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 5 hours to research Malaysian expense categories, SST record-keeping, and MyInvois preparation points and build a quarterly income-and-expense tracker from a blank sheet. With this tracker: about 15 minutes to set the year, review the Malaysian sample data, and log your first expense. (Shop's published estimate.)
 - **Verification:** Sample data verified — 68/68 checks passed (LibreOffice recalculation). Sample expected values published in the README (2025: income RM 31,000; expenses RM 7,588; net RM 23,412; tax inside expenses RM 317.97).
-- **Purchase URL:** https://applepeel.gumroad.com/l/ubtfxw
+- **Purchase URL:** https://applepeel.gumroad.com/l/ubtfxw?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-germany-edition — Expense Tracker — Germany Edition
 
@@ -254,7 +254,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 6 hours to research EÜR categories and German VAT treatment and build a tracker with VAT extraction and a quarterly VAT summary from a blank sheet. With this tracker: about 15 minutes to set the calendar year, review the sample data, and log your first expense. (Shop's published estimate.)
 - **Verification:** Sample data verified — 71/71 checks passed (LibreOffice recalculation). Sample expected values published in the README (2026: income EUR 16,660.00; expenses EUR 2,314.70; net EUR 14,345.30; input VAT EUR 227.89; estimated net VAT EUR 2,432.11).
-- **Purchase URL:** https://applepeel.gumroad.com/l/kwxwq
+- **Purchase URL:** https://applepeel.gumroad.com/l/kwxwq?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-quarterly-estimated-tax — Quarterly Estimated Tax Worksheet
 
@@ -266,7 +266,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 12 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 4 hours to work through the Form 1040-ES logic and build a worksheet that separates self-employment tax from income tax and splits the result into four payments. With this worksheet: about 10 minutes to enter your expected income, expenses, and assumptions and see the four quarterly amounts. (Shop's published estimate.)
 - **Verification:** Sample data verified — 40/40 checks passed (LibreOffice recalculation vs. independent Python calculation). Sample expected values published in the README (net profit $50,000; SE tax estimate $7,064.78; income tax estimate $4,736.11; total $11,800.89; quarterly $2,200.22 × 3 + $2,200.23).
-- **Purchase URL:** https://applepeel.gumroad.com/l/xluplz
+- **Purchase URL:** https://applepeel.gumroad.com/l/xluplz?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-gulf-kit — Gulf Business Finance Kit
 
@@ -278,7 +278,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 129 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 12 hours to research UAE and Saudi VAT record-keeping and build two trackers, bilingual invoice templates, and a FATOORA preparation checklist from blank sheets. With this kit: about 30 minutes to open the Start Here files, choose the UAE or Saudi tracker, and enter your business details. (Shop's published estimate.)
 - **Verification:** Sample data verified by LibreOffice recalculation — UAE 82/82 checks passed (2026 sample: income AED 94,500; expenses AED 46,305; net AED 48,195; VAT inside expenses AED 1,655); Saudi 158/158 checks passed across the English and Arabic editions (income SAR 65,000; expenses SAR 19,800; net SAR 45,200; VAT inside expenses SAR 1,800). Per product README.
-- **Purchase URL:** https://applepeel.gumroad.com/l/aqegum
+- **Purchase URL:** https://applepeel.gumroad.com/l/aqegum?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-gulf-kit-deluxe — Gulf Business Finance Kit Deluxe
 
@@ -290,7 +290,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 179 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 20 hours to research UAE and Saudi VAT workflows and build the finance kit plus cash-flow, payroll, inventory, client, project, and zakat workbooks from blank sheets. With this Deluxe kit: about 45 minutes to review the workbook map, open the Start Here files, and set up the first tracker you need. (Shop's published estimate.)
 - **Verification:** Sample data verified by LibreOffice recalculation (per Deluxe README) — core kit: UAE 82/82, Saudi 158/158 (EN + AR); Cash Flow 49/49 (EN + AR); Payroll 67/67 (EN + AR); Inventory / Client & Project / Business Zakat 55/55 across the three workbooks. Sample expected values are published in the README (e.g. payroll sample: 4 staff; zakat sample: net zakatable 185,000 → estimated 4,625.00).
-- **Purchase URL:** https://applepeel.gumroad.com/l/zrfeh
+- **Purchase URL:** https://applepeel.gumroad.com/l/zrfeh?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-all-access — OwlSheets Global All-Access
 
@@ -302,7 +302,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 499 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 20 hours to compare separate country trackers and build comparable expense, tax, dashboard, and Gulf VAT workflows for several countries from blank sheets. With this All-Access pass: about 30 minutes to open the Start Here guide, choose the first country edition you need, and begin with its sample data. (Shop's published estimate.)
 - **Verification:** Bundle contents inspected file-by-file before the v1.2 swap (2026-12-09). Component products carry their own recalculation verifications (see the individual summaries: Schedule C 76/76, India 128/128, Malaysia-class checks inside components, Gulf UAE 82/82 and Saudi 158/158).
-- **Purchase URL:** https://applepeel.gumroad.com/l/gtgfo
+- **Purchase URL:** https://applepeel.gumroad.com/l/gtgfo?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-new-country-setup-kit — New Country Setup Kit
 
@@ -314,7 +314,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 24 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 8 hours to assemble a move-abroad checklist, document register, first-90-days plan, local-currency budget, and multi-currency freelance tracker from scattered notes and blank sheets. With this kit: about 20 minutes to open the English or Arabic edition, enter your move date, and start the pre-move checklist. (Shop's published estimate.)
 - **Verification:** LibreOffice recalculation of both EN and AR editions, zero error cells; 126/126 independent checks passed (checklist progress, document days-left, budget differences, monthly freelance income/expense aggregation with per-row exchange rates) on 2026-12-12. Distributed zip verified identical to the checked files.
-- **Purchase URL:** https://applepeel.gumroad.com/l/kfyxer
+- **Purchase URL:** https://applepeel.gumroad.com/l/kfyxer?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-debt-payoff-planner — Debt Payoff Planner
 
@@ -326,7 +326,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 14 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 4 hours to compare payoff strategies and build month-by-month Snowball and Avalanche simulations, interest totals, and payoff dates from a blank sheet. With this planner: about 15 minutes to enter your debts and extra monthly payment and compare both payoff plans. (Shop's published estimate.)
 - **Verification:** Sample data verified — 58/58 checks passed (LibreOffice recalculation matched an independent simulation to the cent, both methods, every debt). Sample expected values published in the README (4 debts totaling $25,700, $620/month: Snowball debt-free in 51 months, interest $5,515.51; Avalanche 50 months, interest $4,997.24; Avalanche saves $518.27 and 1 month on the sample).
-- **Purchase URL:** https://applepeel.gumroad.com/l/eolrue
+- **Purchase URL:** https://applepeel.gumroad.com/l/eolrue?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## gumroad-skills-pack — AI Coding Agent Skills Pack
 
@@ -338,7 +338,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 29 (price_checked: 2026-12-01)
 - **Time saved:** Doing it yourself: about 12 hours to design, write, and test repeatable checkers for spreadsheet totals, listing consistency, price math, delivery zips, UTM links, and invoice-tax summaries from scratch. With this pack: about 30 minutes to run the included verification suite and open the first checker you need. (Shop's published estimate.)
 - **Verification:** Included test suite: `python3 tests/run_all.py` → 6/6 checks passed (last verified 2026-12-03), plus negative tests confirming each checker fails on tampered input (wrong expected value, extra file in the zip, missing UTM parameter). Per product README.
-- **Purchase URL:** https://applepeel.gumroad.com/l/gfevcv
+- **Purchase URL:** https://applepeel.gumroad.com/l/gfevcv?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ## etsy-skills-pack — AI Coding Agent Skills Pack — 7 Verified Checkers for Digital Product Sellers
 
@@ -350,7 +350,7 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 - **Price:** USD 29 (price_checked: 2026-12-10)
 - **Time saved:** Same product as gumroad-skills-pack: doing it yourself about 12 hours; with the pack about 30 minutes to run the verification suite and open the first checker. (Shop's published estimate, written for the product.)
 - **Verification:** Included test suite: 6/6 checks passed (2026-12-03), plus negative tests on tampered input (per product README). Etsy listing fee at publication was $0.20, with auto-renewal shown as 2027-04-09.
-- **Purchase URL:** https://www.etsy.com/jp/listing/4636224793/ai-coding-agent-skills-pack-7-verified
+- **Purchase URL:** https://www.etsy.com/jp/listing/4636224793/ai-coding-agent-skills-pack-7-verified?utm_source=owlsheets_catalog&utm_medium=agent_catalog&utm_campaign=catalog_v02
 
 ---
 
