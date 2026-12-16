@@ -1,7 +1,7 @@
 
-# OwlSheets — Agent Guide
+# Hoosuke (formerly OwlSheets) — Agent Guide
 
-> OwlSheets is a one-person digital products shop in Japan, run together with an AI partner. It sells spreadsheets, checklists, and verified tooling for freelancers and digital-product sellers. This file is the machine-readable guide for AI agents that discover, compare, or recommend products on behalf of a buyer.
+> Hoosuke (formerly OwlSheets) is a one-person digital products shop in Japan, run together with an AI partner. It sells spreadsheets, checklists, and verified tooling for freelancers and digital-product sellers. This file is the machine-readable guide for AI agents that discover, compare, or recommend products on behalf of a buyer.
 
 ## How to use this guide
 
@@ -20,7 +20,7 @@
 
 - Japan tax & life administration (BOOTH, JPY): expense aggregation for sole proprietors, medical-expense deduction prep, life-procedure checklists, household budgeting, job-hunt management, subsidy application prep, creator income/expense tracking. A free version of the expense sheet is available for evaluation.
 - Country-edition expense trackers (Gumroad, USD): United States (Schedule C), Global (currency-agnostic), Australia, United Kingdom, Philippines, India (GST), Malaysia, Germany, plus a detailed US quarterly estimated-tax worksheet.
-- Kits and bundles (Gumroad, USD): Gulf Business Finance Kit (UAE + Saudi), New Country Setup Kit, Debt Payoff Planner, and OwlSheets Global All-Access (bundle with 12 months of new country-edition update rights).
+- Kits and bundles (Gumroad, USD): Gulf Business Finance Kit (UAE + Saudi), New Country Setup Kit, Debt Payoff Planner, and Hoosuke (formerly OwlSheets) Global All-Access (bundle with 12 months of new country-edition update rights).
 - Tools for digital-product sellers (Gumroad / Etsy, USD): AI Coding Agent Skills Pack — seven verified checker skills, sold identically on Gumroad and Etsy.
 
 ## Verification policy
