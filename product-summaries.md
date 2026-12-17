@@ -1,6 +1,6 @@
-# OwlSheets — Agent-Facing Product Summaries (Phase 2)
+# Hoosuke (formerly OwlSheets) — Agent-Facing Product Summaries
 
-Generated: 2026-12-10. Companion to `catalog.json` (v0.1).
+Generated: 2026-12-10. Shop name updated: 2026-12-17. Companion to `catalog.json` (v0.2.1).
 
 Rules used to build this file:
 
@@ -9,7 +9,7 @@ Rules used to build this file:
 - Where a fact could not be confirmed in the product's source files, the field says "not documented in source files" instead of guessing.
 - "Time saved" figures are the shop's own published estimates (from the product files' "What this saves you" blocks); they are estimates, not measured results.
 
-Shop: OwlSheets — one-person digital products shop in Japan, run together with an AI partner.
+Shop: Hoosuke (formerly OwlSheets) — one-person digital products shop in Japan, run together with an AI partner.
 Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gumroad.com / Etsy https://owlsheets.etsy.com
 
 ---
@@ -148,9 +148,9 @@ Storefronts: BOOTH https://atsuatsuatsu.booth.pm / Gumroad https://applepeel.gum
 
 ## booth-minerva-stamps-jp — ミネルヴァ BOOTH限定スタンプ v3 JP
 
-- **What it is:** A BOOTH-exclusive digital stamp pack of Minerva, the OwlSheets owl mascot: 12 transparent PNG stamps with Japanese phrases for money and work scenes (tax-filing encouragement, receipts, expenses, budget, deadlines, sales, thanks). The designs and phrases are all different from the LINE stamp edition.
+- **What it is:** A BOOTH-exclusive digital stamp pack of Minerva, the Hoosuke owl mascot: 12 transparent PNG stamps with Japanese phrases for money and work scenes (tax-filing encouragement, receipts, expenses, budget, deadlines, sales, thanks). The designs and phrases are all different from the LINE stamp edition.
 - **Who it is for:** Freelancers and side-business earners who want money-and-work themed stamps for chats, notes, and social posts (per product listing/README). Personal use by the buyer.
-- **Who it is NOT for:** Anyone who wants LINE stamps — this pack is not in LINE stamp format and cannot be used in LINE (a separate LINE edition exists). Commercial use (e.g. in images promoting your own products) requires prior consultation with OwlSheets; redistribution, resale, sharing, resale as material, and use for AI training are prohibited (per product README).
+- **Who it is NOT for:** Anyone who wants LINE stamps — this pack is not in LINE stamp format and cannot be used in LINE (a separate LINE edition exists). Commercial use (e.g. in images promoting your own products) requires prior consultation with Hoosuke; redistribution, resale, sharing, resale as material, and use for AI training are prohibited (per product README).
 - **Contents / structure:** 12 transparent PNG images, 740×640 px, with white outlines (legible on light and dark backgrounds), plus a usage README. Documented uses: Discord stamps/emoji (upload in server settings), Telegram (via the official @Stickers bot), note apps such as GoodNotes / Notion, and pasting onto X / Instagram post images. The 12 phrases are listed in the product README.
 - **Format & requirements:** PNG image files (transparent background). No spreadsheet software required.
 - **Price:** JPY 300 (price_checked: 2026-12-01)
