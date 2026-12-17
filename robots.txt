@@ -1,4 +1,4 @@
-# OwlSheets machine-readable catalog.
+# Hoosuke (formerly OwlSheets) machine-readable catalog.
 # AI crawlers and agents are explicitly welcome: this catalog exists to be read by them.
 # (User-agent names follow each vendor's published crawler names as of 2026-12; re-check at deploy time.)
 
